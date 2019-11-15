@@ -1,4 +1,4 @@
-# Daily FX Turnover
+# Interest Rate
 > Daily interbank money market rates and volumes of transactions according to tenure. (2015 - present)
 ### Usage
 ### interestRate()
