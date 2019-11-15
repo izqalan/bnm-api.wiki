@@ -4,6 +4,7 @@
 ### Usage
 ### baseRate()
 by latest
+
 ```bnm.baseRate().then(response => console.log(response))```
 
 ### baseRate(bank_code)
