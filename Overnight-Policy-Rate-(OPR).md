@@ -1,4 +1,4 @@
-# Kijang Emas
+# Editing Overnight Policy Rate (OPR)
 > Overnight Policy Rate (OPR) decided by the Monetary Policy Committee.
 ### Usage
 ### opr()
