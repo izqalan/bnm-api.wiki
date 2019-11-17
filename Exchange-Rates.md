@@ -35,7 +35,7 @@ bnm.exchangeRate().then(response => console.log(response))
 by currency code. ie. USD, EUR, JPY
 
 ```
-bnm.xchgRateCurrency('currency_code')
+bnm.xchgRate('currency_code')
 ```
 #### Output
 ```
