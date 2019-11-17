@@ -7,21 +7,84 @@ by latest
 ```
 bnm.exchangeRate().then(response => console.log(response))
 ```
+#### Output
+```
+{
+  "meta": {
+    "last_updated": "2019-11-17T12:51:22Z",
+    "total_result": 0,
+    "quote": "rm",
+    "session": "1130"
+  },
+  "data": [
+    {
+      "currency_code": "str",
+      "unit": 0,
+      "rate": {
+        "date": "2019-11-17",
+        "buying_rate": 0,
+        "selling_rate": 0,
+        "middle_rate": 0
+      }
+    }
+  ]
+}
+```
 
 ### xchgRateCurrency(_currency_code_)
 by currency code. ie. USD, EUR, JPY
 
 ```
-bnm.xchgRateCurrency('_currency_code_')
+bnm.xchgRateCurrency('currency_code')
 ```
-
+#### Output
+```
+{
+  "meta": {
+    "last_updated": "2019-11-17T12:51:22Z",
+    "total_result": 0,
+    "quote": "rm",
+    "session": "1130"
+  },
+  "data": {
+    "currency_code": "str",
+    "unit": 0,
+    "rate": {
+      "date": "2019-11-17",
+      "buying_rate": 0,
+      "selling_rate": 0,
+      "middle_rate": 0
+    }
+  }
+}
+```
 ### xchgRateByDate(_currency_code_, _date_)
 by currency code with specific date. Date with format as defined by RFC 3339, section 5.6
 
 ```
 bnm.xchgRateByDate('currency_code', 'yyyy-mm-dd')
 ```
-
+#### Output
+```
+{
+  "meta": {
+    "last_updated": "2019-11-17T12:51:22Z",
+    "total_result": 0,
+    "quote": "rm",
+    "session": "1130"
+  },
+  "data": {
+    "currency_code": "str",
+    "unit": 0,
+    "rate": {
+      "date": "2019-11-17",
+      "buying_rate": 0,
+      "selling_rate": 0,
+      "middle_rate": 0
+    }
+  }
+}
+```
 ### xchgRateByYearMonth(currency_code, year, month)
 by currency, year and month
 
