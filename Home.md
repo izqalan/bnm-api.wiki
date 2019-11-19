@@ -1,5 +1,9 @@
 # Introduction
-An (unofficial) asynchronous Javascript library of Bank Negara Open API. 
+[![NPM](https://nodei.co/npm/bnm-api.png)](https://nodei.co/npm/bnm-api/)
+
+_As of 2019-11-20_ ```my-bnm``` _will be moved to a new package name_ ```bnm-api```.
+
+An (unofficial) asynchronous Javascript library of Bank Negara Open API.
 
 ## Limitations
 The methods can **ONLY** run asynchronously.
